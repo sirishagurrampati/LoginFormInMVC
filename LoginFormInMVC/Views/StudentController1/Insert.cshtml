@@ -1,0 +1,7 @@
+﻿@model LoginFormInMVC.Models.LoginModel;
+<h2>Insert Login Record</h2>
+<form asp-action="Insert" method="post">
+    Username:<input type="text" asp-for="UserName" /> <br/>
+    Password:<input type="text" asp-for="Password" /><br/>
+    <button type="submit">Insert</button>
+</form>
